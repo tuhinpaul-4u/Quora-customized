@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quora</title>
+
+    <!-- Fonts & Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="icon" href="./assets/logo.png" />
+    <link href="https://fonts.googleapis.com/css2?family=PT+Serif:wght@400;700&display=swap" rel="stylesheet" />
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="page-layout">
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="web-name">Quora</div>
+        <div class="navbar">
+            <!-- LEFT NAV -->
+            <div class="left-nav">
+                <i class="fa-solid fa-house home"></i>
+                <i class="fa-solid fa-list following"></i>
+                <i class="fa-solid fa-pen-to-square answer"></i>
+                <i class="fa-solid fa-users spaces"></i>
+                <i class="fa-solid fa-bell notifications"></i>
+
+                <div class="search">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input placeholder="Search Quora" />
+                </div>
+            </div>
+
+            <!-- RIGHT NAV -->
+            <div class="right-nav">
+                <button class="btn-1">Try Quora+</button>
+                <img src="./assets/pfp.jpg" alt="Profile Picture" />
+                <i class="fa-solid fa-globe languages"></i>
+                <button class="btn-2">Add question <i class="fa-solid fa-chevron-down"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <div class="sidebar-content">
+            <!-- Scrollable top -->
+            <div class="sidebar-top">
+                <button class="space">
+                    <span class="icon">+</span> Create Space
+                </button>
+                <ul class="spaces-list">
+                    <li><img src="./assets/music.jpg" alt="Music"><span class="dot"></span> Music</li>
+                    <li><img src="./assets/men's-fashion.jpg" alt="Men's Fashion"><span class="dot"></span> Men's Fashion</li>
+                    <li><img src="./assets/men's-wear.jpg" alt="Men's Wear"><span class="dot"></span> Men's Wear</li>
+                    <li><img src="./assets/anime.jpg" alt="Anime"><span class="dot"></span> Anime</li>
+                    <li><img src="./assets/photography.jpg" alt="Photography"><span class="dot"></span> Photography</li>
+                    <li><img src="./assets/cooking.jpg" alt="Cooking"><span class="dot"></span> Cooking</li>
+                    <li><img src="./assets/programing.avif" alt="Programming"><span class="dot"></span> Programming</li>
+                </ul>
+            </div>
+
+            <!-- Fixed bottom -->
+            <div class="sidebar-footer">
+                <a href="#">About</a> ·
+                <a href="#">Careers</a> ·
+                <a href="#">Terms</a> ·
+                <a href="#">Privacy</a> ·
+                <a href="#">Acceptable Use</a> ·
+                <a href="#">Advertise</a> ·
+                <a href="#">Press</a> ·
+                <a href="#">Your Ad Choices</a> ·
+                <a href="#">Grievance Officer</a>
+            </div>
+        </div>
+    </aside>
+
+    <!-- MAIN FEED -->
+    <main class="main-feed">
+        <!-- ASK BAR -->
+        <div class="ask-container">
+            <img src="./assets/pfp.jpg" alt="Profile" class="profile-pic" />
+            <div class="ask-box">
+                <input type="text" placeholder="What do you want to ask or share?" />
+                <div class="ask-actions">
+                    <button class="ask-btn"><i class="fa-solid fa-clipboard-question"></i> Ask</button>
+                    <span>|</span>
+                    <button class="answer-btn"><i class="fa-solid fa-pen-to-square"></i> Answer</button>
+                    <span>|</span>
+                    <button class="post-btn"><i class="fa-solid fa-pencil"></i> Post</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- POST -->
+        <div class="post">
+            <div class="post-header">
+                <img src="./assets/user1.jpg" alt="User" class="post-profile-pic" />
+                <div class="post-user-details">
+                    <span class="post-username">Dayumn</span>
+                    <span class="dot-separator">·</span>
+                    <span class="post-time">2h ago</span>
+                    <button class="follow-btn">Follow</button>
+                </div>
+            </div>
+
+            <h3>What did Tanjiro do to Akaza?</h3>
+            <p>This is huge spoilers in the manga, so be warned</p>
+            <img src="./assets/post.webp" alt="infinitycastle" />
+            <div class="post_actions">
+                <span><i class="fa-regular fa-thumbs-up"></i> 790</span>
+                <span><i class="fa-regular fa-comment"></i> 33</span>
+                <span><i class="fa-solid fa-share"></i> 7</span>
+            </div>
+        </div>
+    </main>
+
+    <!-- RIGHT PANEL -->
+    <aside class="right-panel">
+        <!-- Ad 1 -->
+        <div class="ad-container">
+            <p class="ad-label">Advertisement</p>
+            <div class="ad-box">
+                <img src="./assets/ad1.jpg" alt="Expedia Ad" />
+                <button class="info-btn">i</button>
+                <div class="ad-content">
+                    <h2>Expedia</h2>
+                    <p>Made to Travel</p>
+                    <button class="book-btn">Book now</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Ad 2 -->
+        <div class="ad-container">
+            <p class="ad-label">Advertisement</p>
+            <div class="ad-box">
+                <img src="./assets/ad2.jpg" alt="Travel Ad" />
+                <button class="info-btn">i</button>
+                <div class="ad-content">
+                    <h2>Visit Greece</h2>
+                    <p>Your dream holiday awaits</p>
+                    <button class="book-btn">Learn more</button>
+                </div>
+            </div>
+        </div>
+    </aside>
+</div>
+
+<!-- Script -->
+<script src="script.js"></script>
+</body>
+</html>

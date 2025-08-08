@@ -1,0 +1,419 @@
+body{
+    margin: 0;
+    background-color: #181818;
+    color: white;
+    font-family: 'PT Serif',serif;
+}
+
+.page-layout{
+    display: grid;
+    grid-template-columns: 240px 1fr 300px;
+    gap: 16px;
+    margin-top: 70px;
+    padding: 0 20px;
+    /* height: calc(100vh - 70px); fill screen height */
+}
+
+/*Header*/
+header.header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 60px;
+    background-color: #262626;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: nowrap;
+    padding: 0 20px;
+    z-index: 1000;
+}
+
+.web-name{
+    font-size: 28px;
+    font-weight: bold;
+    color: red;
+    margin-left: 60px;
+    margin-right: 60px;
+    justify-content: center;
+}
+.navbar {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex: 1;
+  /* justify-content: space-between; */
+}
+
+.left-nav,.right-nav{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    justify-content: space-between;
+}
+
+.right-nav img{
+  height: 35px;
+  width: 35px;
+  border-radius: 50%;
+}
+
+.navbar i{
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.search {
+  display: flex;
+  align-items: center;
+  background-color: #181818;
+  padding: 6px 10px;
+  width: 400px;
+  flex:1;
+}
+
+.search i{
+  font-size: 15px;
+}
+
+.btn-1,.btn-2{
+    padding: 6px 12px;
+    border: none;
+    border-radius: 20px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.btn-1{
+    background-color: #333;
+    color: white;
+}
+
+.btn-2{
+    background-color: red;
+    color: white;
+}
+
+.search input {
+  background: transparent;
+  border: none;
+  color: white;
+  margin-left: 8px;
+  outline: none;
+  width: 100%;
+}
+
+/* Sidebar container */
+.sidebar {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; /* footer stays bottom */
+    padding: 20px;
+    background-color: #202020;
+    position: sticky;
+    top: 60px;
+    height: calc(100vh - 60px); /* full sidebar height minus navbar */
+}
+
+/* Scrollable section for spaces */
+.sidebar-top {
+    flex: 1;
+    overflow-y: auto;
+    padding-right: 5px;
+}
+
+/* Create Space button */
+.sidebar .space {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background-color: #2a2a2a;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.sidebar .space .icon {
+    background-color: #333;
+    width: 20px;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+}
+
+/* Spaces list */
+.spaces-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.spaces-list li {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 0;
+    font-size: 14px;
+    position: relative;
+    cursor: pointer;
+}
+
+.spaces-list li img {
+    width: 28px;
+    height: 28px;
+    border-radius: 4px;
+}
+
+.spaces-list li .dot {
+    width: 8px;
+    height: 8px;
+    background-color: red;
+    border-radius: 50%;
+    position: absolute;
+    left: 20px;
+    top: 4px;
+}
+
+/* Footer stays visible */
+.sidebar-footer {
+    font-size: 12px;
+    color: #aaa;
+    line-height: 1.6;
+    padding-top: 10px;
+    border-top: 1px solid #333;
+}
+
+.sidebar-footer a {
+    color: #aaa;
+    text-decoration: none;
+}
+
+.sidebar-footer a:hover {
+    text-decoration: underline;
+}
+
+/* Custom scrollbar */
+.sidebar-top::-webkit-scrollbar {
+    width: 6px;
+}
+.sidebar-top::-webkit-scrollbar-thumb {
+    background-color: #444;
+    border-radius: 4px;
+}
+.sidebar-top::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+/* main feed */
+main.main-feed{
+    overflow-y:auto; /*scroll here*/
+    padding: 16px;
+    background-color: #202020;
+    border-radius: 8px;
+}
+
+.ask-container {
+    display: flex;
+    align-items: center;
+    background-color: #181818;
+    padding: 12px 16px;
+    border-radius: 10px;
+    gap: 12px;
+    max-width: 100%;
+    margin-bottom: 20px;
+}
+
+.profile-pic {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.ask-box {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #262626;
+    border-radius: 25px;
+    padding: 6px 12px;
+}
+
+.ask-box input {
+    flex: 1;
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 14px;
+    outline: none;
+}
+
+.ask-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.ask-actions button {
+    background: none;
+    border: none;
+    color: #ccc;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+    padding: 6px 8px;
+    border-radius: 6px;
+    transition: background 0.2s;
+}
+
+.ask-actions button:hover {
+    background-color: #333;
+    color: white;
+}
+
+.ask-actions span {
+    color: gray;
+}
+
+.post-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+    gap: 10px;
+}
+
+.post-header .post-profile-pic {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.post-user-details {
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+    color: white;
+    flex: 1;
+}
+
+.post-username {
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.dot-separator {
+    margin: 0 6px;
+    color: gray;
+}
+
+.post-time {
+    color: gray;
+    font-size: 13px;
+}
+
+.post img{
+  width: 100%;
+  margin-bottom: 4px;
+}
+
+.follow-btn {
+    background-color: transparent;
+    border:none;
+    color: rgb(55, 106, 207);
+    padding: 3px 12px;
+    font-size: 13px;
+    cursor: pointer;
+    height: 28px;
+    transition: background 0.2s;
+    margin-left: 8px;
+}
+
+.follow-btn:hover {
+    background-color: #333;
+}
+
+.right-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.ad-container {
+    background-color: #202020;
+    border-radius: 8px;
+    overflow: hidden;
+    text-align: center;
+    color: white;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+}
+
+.ad-label {
+    font-size: 12px;
+    color: #aaa;
+    padding: 8px 0;
+}
+
+.ad-box {
+    position: relative;
+}
+
+.ad-box img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.info-btn {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    background-color: rgba(255,255,255,0.9);
+    border: none;
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.ad-content {
+    padding: 12px;
+}
+
+.ad-content h2 {
+    margin: 0;
+    font-size: 18px;
+}
+
+.ad-content p {
+    font-size: 14px;
+    color: #ccc;
+    margin: 5px 0 15px;
+}
+
+.book-btn {
+    background-color: #ffcc00;
+    color: black;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.book-btn:hover {
+    background-color: #e6b800;
+}
